@@ -1,0 +1,15 @@
+# Apenas para desenvolvimento local. Na VM GCP, instale o Postgres nativo (ver deploy/guia-deploy-gcp.md)
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: alugueis
+      POSTGRES_PASSWORD: alugueis
+      POSTGRES_DB: gestao_alugueis
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

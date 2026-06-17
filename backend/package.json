@@ -1,0 +1,19 @@
+{
+  "name": "gestao-alugueis-backend",
+  "version": "1.0.0",
+  "description": "API do Sistema de Gestão de Imóveis para Aluguel (uso interno — Ritter)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "migrate": "node src/migrate.js",
+    "seed:aptos": "node seed-apartamentos.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
